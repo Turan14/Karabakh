@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qarabağ Məlumat Portalı</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">Azad<span>QARABAĞ</span></div>
+            <ul class="menu" id="navMenu">
+                <li><a href="#home">Ana Səhifə</a></li>
+                <li><a href="#regions">Regionlar</a></li>
+                <li><a href="#infra">İnfrastruktur</a></li>
+            </ul>
+            <div class="burger-btn" id="burger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </nav>
+    </header>
+
+     <section id="home" class="top">
+  <div class="hero-slider" id="heroSlider" aria-roledescription="carousel">
+    <div class="hero-slide is-active" style="background-image:url('https://static.president.az/upload/1340x1020/2025/12/24/1766580738_ad48d88ae26a51870949339fbe9050d9.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('https://static.president.az/upload/2360x1196/2021/03/17/8dbplb3c1b_015.JPG');"></div>
+    <div class="hero-slide" style="background-image:url('https://www.azernews.az/media/2022/10/22/zengilan_airport_221022-3.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('https://files.modern.az/articles/2025/02/06/1738837845_w_1617388373482387851264_1200x630.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('https://az.trend.az/media/2025/07/19/president_karabakh.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('https://idsb.tmgrup.com.tr/ly/uploads/images/2024/09/24/347310.jpeg');"></div>
+    <div class="hero-slide" style="background-image:url('https://static.president.az/upload/1340x1020/2023/05/10/1683737398_8f75f940b52fa2b4aa4d8ccf4d64b387.jpg');"></div>
+    <div class="hero-overlay top-content">
+      <h1>QARABAĞIN YENİ ÇÖHRƏSİ</h1>
+      <p>Tarixi mirasın müasir infrastrukturla vəhdəti</p>
+    </div>
+
+    <button class="hero-btn prev" type="button" aria-label="Əvvəlki" id="heroPrev">&#10094;</button>
+    <button class="hero-btn next" type="button" aria-label="Növbəti" id="heroNext">&#10095;</button>
+
+    <div class="hero-dots" id="heroDots" aria-label="Slayd göstəriciləri"></div>
+  </div>
+</section>
+
+    <section id="regions" class="main-container">
+        <input
+            type="text"
+            id="regionSearch"
+            class="search"
+            placeholder="Region axtar"
+        />
+
+        <p id="searchCount" class="searchCount"></p>
+
+        <h2 class="section-title">AZAD OLUNMUŞ CƏNNƏT</h2>
+        <div class="cards-grid">
+            
+            <div class="region-card">
+                <img src="https://files.azedu.az/articles/2023/10/11/99918.jpg" alt="Xankəndi">
+                <div class="card-text">
+                    <h3>Xankəndi</h3>
+                    <p>Xankəndi şəhəri 2023-cü ildə suverenliyimizin tam bərpası ilə Qarabağ Universitetinin açılması və infrastrukturun yenilənməsi kimi quruculuq işlərinə başlanılıb.Şəhərin idman rəmzi Xankəndi stadionudur. Şəhərə gələn qonaqların seçimi <a href="https://khankendihotels.az/az" target="_blank" title="Otelin rəsmi saytına gedin" class="card-link">Xankəndi Hoteli</a>dir. Strateji əhəmiyyətli Xankəndi bu gün həm də mühüm beynəlxalq və diplomatik tədbirlərin keçirildiyi mərkəzə çevrilməkdədir.</p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://science.gov.az/uploads/news/985_1706004389.jpg" alt="Şuşa">
+                <div class="card-text">
+                    <h3>Şuşa</h3>
+                    <p>Yuxarı/Aşağı Gövhər Ağa məscidi,Saatlı məscidi, Xan qızı Natavanın evi və Şuşa qalası şəhərin tarixi memarlıq abidələrindəndirlər. Şəhər yaxınlığında yerləşən məşhur İsa bulağı öz sərin və şəffaf suyu ilə tanınır. <a href="https://www.shushahotel.com/az" target="_blank" title="Otelin rəsmi saytına gedin" class="card-link">Şuşa hoteli</a> şəhərin tarixi mərkəzində yerləşərək qonaqlara həm lüks konfor, həm də Qarabağın bənzərsiz təbiəti ilə vəhdətdə müasir xidmət təklif edən ən möhtəşəm qonaqlama məkanıdır. </p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://qebulol.az/wp-content/uploads/2025/09/lachin_airport_1_01.jpg" alt="Laçın">
+                <div class="card-text">
+                    <h3>Laçın</h3>
+                    <p>Həkəri çayı sahilində yenidən qurulan "Ağıllı şəhər",Ekoturizm və "Həkəri Balıq Təsərrüfatı" ilə məşhurdur. Bölgə həmçinin zəngin dağ mənzərələri və təmiz havası ilə təbiətsevərlər üçün ideal istirahət məkanı hesab olunur. Şəhərdə müasir üslubda inşa edilmiş <a href="https://lachinresort.az/en" target="_blank" title="Otelin rəsmi saytına gedin" class="card-link">Laçın Resort</a> həm yerli, həm də xarici turistlərə mənzərəli dağ mənzərəsi fonunda yüksək səviyyəli qonaqlama xidmətləri təklif edir.</p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://www.aniarc.am/wp-content/uploads/2015/04/Dadivank.jpg" alt="Kəlbəcər">
+                <div class="card-text">
+                    <h3>Kəlbəcər</h3>
+                    <p>Kəlbəcər Azərbaycanın ən hündür dağlıq bölgəsi olmaqla yanaşı, öz zəngin qızıl yataqları ilə seçilir. Rayon İstisu mineral bulaqları və Xudavəng monastırı kimi mühüm tarixi-mədəni abidələrə sahibdir. Hazırda burada nəhəng Murovdağ tuneli inşa edilir və "Böyük Qayıdış" proqramı çərçivəsində müasir yaşayış infrastrukturu sürətlə qurulur.</p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://admin.aztv.az//userfiles/old/news/2023/10/17/muharibe-esas.jpg" alt="Füzuli">
+                <div class="card-text">
+                    <h3>Füzuli</h3>
+                    <p>Füzuli özünün qədim tarixi abidələri və məşhur karvansaraları ilə tanınan strateji bölgədir. Burada qısa müddətdə Qarabağın ilk hava qapısı sayılan Füzuli Beynəlxalq Hava Limanı inşa edilmiş və müasir şəhərsalma layihələrinin icrasına başlanılmışdır. </p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://corp.ady.az/resized/resize868/center/pages/2848/agdam-1.jpg" alt="Ağdam">
+                <div class="card-text">
+                    <h3>Ağdam</h3>
+                    <p>Ağdam "Ağıllı şəhər" konsepsiyası, nəhəng Sənaye Parkı və müasir dəmir yolu stansiyası ilə Qarabağın əsas iqtisadi-logistik mərkəzi kimi sıfırdan yenidən qurulur. Şəhərin mərkəzində ucalan müasir <a href="https://www.aghdamcityhotel.az/" target="_blank" title="Otelin rəsmi saytına gedin" class="card-link">Ağdam City Hotel</a> qonaqlara beynəlxalq standartlara uyğun lüks konfor və şəhərə açılan mənzərə təklif edir.</p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://medeniyyet.info.az/img/news/900x/_1683646369.jpg" alt="Xocavənd">
+                <div class="card-text">
+                    <h3>Xocavənd</h3>
+                    <p> Xocavənd Azıx mağarası ilə bəşəriyyətin ən qədim yaşayış məskənlərindən biri sayılan, zəngin meşə örtüyünə malik tarixi diyardır. Rayonda qədim alban abidələrinin qorunması və müasir yaşayış infrastrukturunun qurulması mərhələsinə başlanılmışdır. Hazırda yenidən qurulan Hadrut qəsəbəsi Xocavəndi Qarabağın mühüm istirahət mərkəzinə çevirir.</p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://olaylar.az/media/2024/07/11/xocali.png" alt="Xocalı">
+                <div class="card-text">
+                    <h3>Xocalı</h3>
+                    <p>Xocalı Qarabağın mərkəzində, strateji əhəmiyyətli bir mövqedə yerləşən qədim Azərbaycan torpağıdır. Hazırda şəhərdə genişmiqyaslı bərpa-quruculuq işləri aparılır, sakinlərin doğma yurdlarına qayıdışı üçün müasir yaşayış massivləri və infrastruktur obyektləri sürətlə istifadəyə verilir.</p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://admin.aztv.az//userfiles/old/news/2024/10/04/w_1716710822255969655375_1200x630.jpg" alt="Cəbrayıl">
+                <div class="card-text">
+                    <h3>Cəbrayıl</h3>
+                    <p>Cəbrayıl özünün qədim memarlıq incisi olan Xudafərin körpüləri ilə Azərbaycanın tarix və mədəniyyət rəmzlərindən biri hesab olunur. Rayonda "Araz Vadisi İqtisadi Zonası" Sənaye Parkı yaradılmış və regionun logistik mərkəzə çevrilməsi üçün genişmiqyaslı infrastruktur layihələrinə başlanılmışdır.</p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://img.edebiyyatqazeti.az/news/2020/10/photo_6368.jpg?v=MjAyMC0xMC0yNiAxMzoxMzowMQ==" alt="Qubadlı">
+                <div class="card-text">
+                    <h3>Qubadlı</h3>
+                    <p>Qubadlı Bərgüşad və Həkəri çaylarının qovuşduğu mənzərəli ərazidə yerləşən, özünün məhsuldar torpaqları və qədim mağara-məbədləri ilə tanınan strateji bölgədir. Hazırda Qubadlı həm ekoloji təmiz kənd təsərrüfatı potensialı, həm də yenidən qurulan müasir yaşayış massivləri ilə "Böyük Qayıdış"ın mühüm ünvanlarından birinə çevrilir.</p>
+                </div>
+            </div>
+
+            <div class="region-card">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Z%C9%99ngilan_C%C3%BCm%C9%99_M%C9%99scidinin_%C9%99sas_fasad%C4%B1.jpg" alt="Zəngilan">
+                <div class="card-text">
+                    <h3>Zəngilan</h3>
+                    <p>Zəngilan Araz çayı sahili boyunca yerləşən qızıl yataqları və Avropanın ən böyük çinar meşəsi olan Bəsitçay Dövlət Təbiət Qoruğu ilə tanınır. Burada Zəngilan Beynəlxalq Hava Limanı tikilmiş və Azərbaycanın ilk "Ağıllı kənd" layihəsi olan Ağalı kəndi istifadəyə verilib. Zəngəzur dəhlizinin açılması ilə bölgənin ən mühüm tranzit nöqtəsinə çevrilməkdədir.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="infra" class="infra-class">
+        <div class="main-container">
+            <h2 class="section-title">Nəqliyyat və Logistika</h2>
+            <div class="infra-flex">
+                <div class="infra-box">
+                    <i class="fas fa-plane"></i>
+                    <h4>Aeroportlar</h4>
+                    <p>Füzuli, Zəngilan (fəaliyyətdə) və Laçın (tikilir) Beynəlxalq Hava Limanları.</p>
+                </div>
+                <div class="infra-box">
+                    <i class="fas fa-train"></i>
+                    <h4>Dəmiryolları</h4>
+                    <p>Bərdə-Ağdam və Horadiz-Ağbənd (Zəngəzur dəhlizi istiqaməti) dəmir yolu xətləri.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Qarabağ Turizm Portalı</p>
+    </footer>
+
+    <div class="modal" id="modal" aria-hidden="true">
+        <div class="modal-box" role="dialog" aria-modal="true">
+            <button class="modal-close" id="modalClose" aria-label="Bağla">&times;</button>
+
+            <img id="modalImg" alt="" />
+
+            <div class="modal-text">
+                <h3 id="modalTitle"></h3>
+                <p id="modalDesc"></p>
+
+                <div class="modal-guide" id="modalGuide"></div>
+
+               
+                <div id="modalLinks"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
